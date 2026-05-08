@@ -10,7 +10,7 @@ try:
             obj=wa.Weather(Divison)
             obj.tempreture()
             obj.wind_speed()
-            obj.wind_speed()
+            obj.wind_direction()
             obj.condition()
         elif inp=="2":
             break
